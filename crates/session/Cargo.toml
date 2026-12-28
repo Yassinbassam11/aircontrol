@@ -1,0 +1,13 @@
+[package]
+name = "ac-session"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+ac-core.workspace = true
+ac-keyboard.workspace = true
+ac-ui.workspace = true
+
+[dev-dependencies]
+serde_json = "1"

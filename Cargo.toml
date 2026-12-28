@@ -1,0 +1,28 @@
+[workspace]
+resolver = "2"
+
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.1"
+edition = "2021"
+publish = false
+
+[workspace.dependencies]
+ac-core = { path = "crates/core" }
+ac-vision = { path = "crates/vision" }
+ac-keyboard = { path = "crates/keyboard" }
+ac-platform = { path = "crates/platform" }
+ac-ui = { path = "crates/ui" }
+ac-session = { path = "crates/session" }
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+# Unwinding must stay on: the panic hook and Drop guards release held buttons.
+panic = "unwind"

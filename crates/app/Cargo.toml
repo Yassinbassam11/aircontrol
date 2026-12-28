@@ -1,0 +1,15 @@
+[package]
+name = "aircontrol"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+ac-core.workspace = true
+ac-vision.workspace = true
+ac-keyboard.workspace = true
+ac-platform.workspace = true
+ac-session.workspace = true
+ac-ui.workspace = true
+serde_json = "1"
+toml.workspace = true
