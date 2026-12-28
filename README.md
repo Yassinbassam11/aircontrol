@@ -260,3 +260,10 @@ flowchart LR
 ## Credits
 
 Hand models from [MediaPipe](https://github.com/google-ai-edge/mediapipe) (Apache-2.0), [ONNX Runtime](https://github.com/microsoft/onnxruntime) (MIT), and word lists adapted from [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (CC-BY-SA-4.0). Details are in [THIRD-PARTY.md](THIRD-PARTY.md).
+
+## License
+
+Copyright (C) 2026 Yassin Bassam (@Yassinbassam11)
+
+AirControl is free software, licensed under the [GNU General Public License v3.0](LICENSE).
+It comes with no warranty. Included third-party parts keep their own licenses. See [THIRD-PARTY.md](THIRD-PARTY.md).
